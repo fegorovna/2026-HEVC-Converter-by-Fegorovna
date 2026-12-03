@@ -24,7 +24,7 @@ Choose your preferred language to read the guide and quick-start instructions:
 | Language | Documentation |
 | :--- | :--- |
 | 🇬🇧 **English** *(Default)* | [**English Guide (`README.eng.md`)**](README.eng.md) |
-| 🇷🇺 **Русский** | [**Русское руководство (`README.ru.md`)**](README.ru.md) |
+| 🇷🇺 **Русский** | [**Русское руководство (`README.rus.md`)**](README.ru.md) |
 | 🇫🇷 **Français** | [Guide Français (`README.fra.md`)](README.fra.md) |
 | 🇩🇪 **Deutsch** | [Deutsche Anleitung (`README.deu.md`)](README.deu.md) |
 | 🇪🇸 **Español** | [Guía en Español (`README.esp.md`)](README.esp.md) |
